@@ -2369,22 +2369,30 @@
 
       /**
        * 7. Heartbeat Monitor Canvas (Zero-Downtime Core System Visual)
+       * 使用時間軸驅動並相容 iOS Safari（不受減少動態效果凍結、適配 60Hz/120Hz ProMotion 與低耗電模式）
        */
       function initHeartbeatCanvas() {
         var canvas = document.getElementById("heartbeatCanvas");
         if (!canvas || !canvas.getContext) return;
         var ctx = canvas.getContext("2d");
         var offset = 0;
-        var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var lastTime = 0;
+        var lastW = 0;
+        var lastH = 0;
+        var cyclePx = 220;
+        var raf = window.requestAnimationFrame || function (cb) { return window.setTimeout(function () { cb(Date.now()); }, 16); };
 
         function resizeCanvas() {
           var parent = canvas.parentElement;
           if (!parent) return;
-          var dpr = Math.min(window.devicePixelRatio || 1, 2);
           var w = parent.clientWidth;
           var h = parent.clientHeight;
-          canvas.width = Math.max(1, Math.floor(w * dpr));
-          canvas.height = Math.max(1, Math.floor(h * dpr));
+          if (w <= 0 || h <= 0) return;
+          var dpr = Math.min(window.devicePixelRatio || 1, 2);
+          lastW = w;
+          lastH = h;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
           ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
         }
 
@@ -2400,57 +2408,77 @@
           return 0;
         }
 
-        function drawFrame() {
+        function drawFrame(now) {
           var parent = canvas.parentElement;
           if (!parent) return;
+
           var w = parent.clientWidth;
           var h = parent.clientHeight;
-          var midY = h * 0.54;
-          var amp = h * 0.38;
-
-          ctx.clearRect(0, 0, w, h);
-
-          var isDark = document.documentElement.getAttribute("data-theme") === "dark";
-          var gridColor = isDark ? "rgba(196, 181, 253, 0.12)" : "rgba(109, 40, 217, 0.09)";
-          var lineColor = isDark ? "#c084fc" : "#8b5cf6";
-
-          // Subtle background grid
-          ctx.strokeStyle = gridColor;
-          ctx.lineWidth = 1;
-          ctx.beginPath();
-          for (var gx = 0; gx < w; gx += 28) {
-            ctx.moveTo(gx, 0);
-            ctx.lineTo(gx, h);
+          if (w !== lastW || h !== lastH) {
+            resizeCanvas();
           }
-          ctx.moveTo(0, midY);
-          ctx.lineTo(w, midY);
-          ctx.stroke();
 
-          // Heartbeat wave
-          ctx.strokeStyle = lineColor;
-          ctx.lineWidth = 2.2;
-          ctx.lineJoin = "round";
-          ctx.beginPath();
-          var cyclePx = 220;
-          for (var x = 0; x <= w; x += 2) {
-            var y = midY + ecgWave((x + offset) / cyclePx) * amp;
-            if (x === 0) ctx.moveTo(x, y);
-            else ctx.lineTo(x, y);
-          }
-          ctx.stroke();
+          if (w > 0 && h > 0) {
+            var currentTime = typeof now === "number" ? now : Date.now();
+            if (!lastTime) lastTime = currentTime;
+            // 以經過時間計算位移，確保 30Hz/60Hz/120Hz 螢幕皆維持相同流暢速度
+            var dt = Math.min(Math.max(currentTime - lastTime, 0), 100);
+            lastTime = currentTime;
 
-          if (!reducedMotion) {
-            offset = (offset + 1.35) % cyclePx;
-            window.requestAnimationFrame(drawFrame);
+            var midY = h * 0.54;
+            var amp = h * 0.38;
+
+            ctx.clearRect(0, 0, w, h);
+
+            var isDark = document.documentElement.getAttribute("data-theme") === "dark";
+            var gridColor = isDark ? "rgba(196, 181, 253, 0.12)" : "rgba(109, 40, 217, 0.09)";
+            var lineColor = isDark ? "#c084fc" : "#8b5cf6";
+
+            // Subtle background grid
+            ctx.strokeStyle = gridColor;
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            for (var gx = 0; gx < w; gx += 28) {
+              ctx.moveTo(gx, 0);
+              ctx.lineTo(gx, h);
+            }
+            ctx.moveTo(0, midY);
+            ctx.lineTo(w, midY);
+            ctx.stroke();
+
+            // Heartbeat wave
+            ctx.strokeStyle = lineColor;
+            ctx.lineWidth = 2.2;
+            ctx.lineJoin = "round";
+            ctx.beginPath();
+            var lastY = midY;
+            for (var x = 0; x <= w; x += 2) {
+              var y = midY + ecgWave((x + offset) / cyclePx) * amp;
+              if (x === 0) ctx.moveTo(x, y);
+              else ctx.lineTo(x, y);
+              lastY = y;
+            }
+            ctx.stroke();
+
+            // Leading pulse dot on the right edge for clear motion feedback
+            ctx.fillStyle = lineColor;
+            ctx.beginPath();
+            ctx.arc(Math.max(4, w - 4), lastY, 3.2, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Advance wave smoothly (~85px per second)
+            offset = (offset + (dt * 0.085)) % cyclePx;
           }
+
+          raf(drawFrame);
         }
 
         resizeCanvas();
-        window.addEventListener("resize", function () {
-          resizeCanvas();
-          if (reducedMotion) drawFrame();
+        window.addEventListener("resize", resizeCanvas);
+        window.addEventListener("orientationchange", function () {
+          window.setTimeout(resizeCanvas, 120);
         });
-        drawFrame();
+        raf(drawFrame);
       }
 
       /**
