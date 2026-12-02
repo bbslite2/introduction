@@ -1,0 +1,2667 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>企業資訊策略領航者｜零中斷數位轉型、資安架構與 AI 治理專家</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="橫跨連鎖零售百貨與 40 餘家院所大型醫療體系的企業資訊策略領航者。專精零中斷核心系統轉換（POS 雙軌測試、HIS 深夜升級）、MS SQL / MongoDB 高可用資安架構、Power BI 決策中樞，以及企業級 AI 治理與 AI 資訊安全落地。" />
+  <meta name="keywords" content="企業資訊策略領航者, 數位轉型, 零中斷系統轉換, POS 雙軌並行, HIS 系統升級, MS SQL, MongoDB, 網路安全分區, Power BI, 微軟 BI, AI 治理, AI 資訊安全, 連鎖零售 IT, 醫療資訊系統" />
+  <meta name="author" content="Stephen Chang｜企業資訊策略領航者" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#7c3aed" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:title" content="企業資訊策略領航者｜零中斷數位轉型與 AI 治理專家" />
+  <meta property="og:description" content="真正的數位轉型，不該讓第一線人員在焦慮中摸索，而是讓系統在無聲中完成進化。深耕零售百貨與醫療體系核心系統轉換與 AI 安全治理。" />
+  <meta property="og:image" content="https://img.ai365.fans/artworks/689e5578-2b38-40a9-ae2e-358a4b85d3d5/qij7nvgxdn.png" />
+  <meta property="og:image:alt" content="企業資訊策略領航者形象照" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="企業資訊策略領航者｜零中斷數位轉型與 AI 治理專家" />
+  <meta name="twitter:description" content="橫跨連鎖零售百貨與大型醫療體系，專精零中斷核心系統轉換、雙軌資安防線、Power BI 決策中樞與 AI 治理。" />
+  <meta name="twitter:image" content="https://img.ai365.fans/artworks/689e5578-2b38-40a9-ae2e-358a4b85d3d5/qij7nvgxdn.png" />
+
+  <!-- GEO & AEO Structured Data (JSON-LD Knowledge Graph) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "#profilepage",
+        "name": "企業資訊策略領航者｜數位轉型與 AI 治理專頁",
+        "inLanguage": "zh-Hant",
+        "mainEntity": {
+          "@id": "#person"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "#person",
+        "name": "Stephen Chang",
+        "jobTitle": "企業資訊策略領航者",
+        "description": "橫跨連鎖零售百貨與 40 餘家院所大型醫療體系的資深資訊領導者，專精於零中斷核心系統轉換、網路安全分區架構、MS SQL 與 MongoDB 雙軌同步複製、Power BI 數據決策中樞，以及企業級 AI 治理與 AI 資訊安全。",
+        "image": "https://img.ai365.fans/artworks/689e5578-2b38-40a9-ae2e-358a4b85d3d5/qij7nvgxdn.png",
+        "sameAs": [
+          "https://www.linkedin.com/in/stephenchang1970",
+          "https://www.facebook.com/bbslite",
+          "https://www.instagram.com/bbslite/"
+        ],
+        "knowsAbout": [
+          "數位轉型策略",
+          "核心系統零中斷轉換",
+          "連鎖零售 POS 系統雙軌並行驗證",
+          "醫療體系 HIS 與資料庫深夜無感升級",
+          "網路安全分區架構",
+          "MS SQL 與 MongoDB 雙軌同步複製機制",
+          "微軟 BI 與 Power BI 決策中樞",
+          "AI 治理 (AI Governance)",
+          "AI 資訊安全 (AI Security)"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "#faqpage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "如何在連鎖零售百貨新館開幕時，確保全新 POS 系統上線零失誤？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "採用「從單一專櫃、樓層區域到全棟」的漸進式驗證策略，並搭配嚴謹的雙軌並行測試，在正式開幕前逐層排除軟硬體與流程風險，確保開幕首日達成零失誤。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "超過 40 家院所的連鎖醫療體系，如何在不影響看診的前提下完成 HIS 與資料庫升級？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "善用每天閉店後的黃金 10 小時，帶領外部廠商團隊以「單院驗證、每日五家推進」的穩健節奏在深夜完成資料庫與 HIS 系統升級，讓醫護人員隔天一早無感接軌、照常看診。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "企業在技術底層與數據應用端，如何同時兼顧高可用資安與決策效率？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "在底層透過「網路安全分區架構」與「MS SQL / MongoDB 雙軌同步複製機制」築起高可用資安防線；在應用端則結合 AI 輔助快速建構微軟 BI 與 Power BI 決策中樞，讓管理層即時掌握商業價值。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "面對未來三到五年的 AI 浪潮，企業最需要優先建置什麼？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "企業不缺 AI 工具，最需要的是「安全落地的護欄」。應將系統治理與風險控管經驗延伸至 AI 治理與 AI 資訊安全領域，才能在擁抱 AI 紅利的同時確保營運穩健、安全且長遠。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ==========================================================================
+       1. Design Tokens & Theme Variables (Light Mode Default - Soft Purple)
+       ========================================================================== */
+    :root {
+      --bg-page: #f7f4fc;
+      --bg-surface: #ffffff;
+      --bg-surface-alt: #f0eafb;
+      --bg-header: rgba(255, 255, 255, 0.9);
+      --text-primary: #1e1633;
+      --text-secondary: #4e4466;
+      --text-muted: #72678a;
+      --accent: #6d28d9;
+      --accent-hover: #5b21b6;
+      --accent-soft: rgba(109, 40, 217, 0.1);
+      --teal: #8b5cf6;
+      --teal-soft: rgba(139, 92, 246, 0.14);
+      --border: #e4dbf6;
+      --shadow-sm: 0 2px 8px rgba(46, 26, 89, 0.06);
+      --shadow-md: 0 10px 28px rgba(46, 26, 89, 0.09);
+      --shadow-lg: 0 18px 42px rgba(46, 26, 89, 0.14);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --header-h: 64px;
+      --max-w: 1120px;
+      --transition: 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #0d1b33;
+      --bg-surface: #142747;
+      --bg-surface-alt: #1c3359;
+      --bg-header: rgba(13, 27, 51, 0.9);
+      --text-primary: #f1f5ff;
+      --text-secondary: #cfdcf2;
+      --text-muted: #93a8cc;
+      --accent: #a78bfa;
+      --accent-hover: #c4b5fd;
+      --accent-soft: rgba(167, 139, 250, 0.18);
+      --teal: #c084fc;
+      --teal-soft: rgba(192, 132, 252, 0.18);
+      --border: #26406b;
+      --shadow-sm: 0 2px 10px rgba(4, 12, 26, 0.32);
+      --shadow-md: 0 12px 30px rgba(4, 12, 26, 0.42);
+      --shadow-lg: 0 20px 46px rgba(4, 12, 26, 0.54);
+    }
+
+    /* ==========================================================================
+       2. Reset & Base Typography (Mobile-First)
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.75;
+      overflow-x: hidden;
+      transition: background-color var(--transition), color var(--transition);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    .section {
+      padding: 56px 0;
+      scroll-margin-top: calc(var(--header-h) + 12px);
+    }
+
+    .section-header {
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--teal);
+      background: var(--teal-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: 1.65rem;
+      line-height: 1.3;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      font-size: 0.98rem;
+      color: var(--text-secondary);
+      max-width: 680px;
+    }
+
+    /* ==========================================================================
+       3. Reading Progress Bar & Sticky Header
+       ========================================================================== */
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      z-index: 1200;
+      background: transparent;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--teal));
+      transition: width 0.08s linear;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      height: var(--header-h);
+      background: var(--bg-header);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      transition: background-color var(--transition), border-color var(--transition);
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 0.98rem;
+      white-space: nowrap;
+    }
+
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #ffffff;
+      background: linear-gradient(135deg, var(--accent), var(--teal));
+      box-shadow: var(--shadow-sm);
+      flex-shrink: 0;
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .desktop-nav a {
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      transition: background-color var(--transition), color var(--transition);
+    }
+
+    .desktop-nav a:hover,
+    .desktop-nav a.active {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      height: 38px;
+      min-width: 38px;
+      padding: 0 10px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: transform 0.15s ease, border-color var(--transition), background-color var(--transition);
+    }
+
+    .icon-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .icon-btn:active {
+      transform: scale(0.96);
+    }
+
+    .icon-btn .btn-label {
+      display: none;
+    }
+
+    /* Music Equalizer Indicator */
+    .music-btn.playing {
+      border-color: var(--teal);
+      color: var(--teal);
+      background: var(--teal-soft);
+    }
+
+    .eq-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 14px;
+    }
+
+    .eq-bars span {
+      width: 2.5px;
+      height: 5px;
+      border-radius: 2px;
+      background: currentColor;
+      transition: height 0.2s ease;
+    }
+
+    .music-btn.playing .eq-bars span:nth-child(1) {
+      animation: eqBounce 0.7s infinite ease-in-out;
+    }
+
+    .music-btn.playing .eq-bars span:nth-child(2) {
+      animation: eqBounce 0.55s infinite ease-in-out 0.15s;
+    }
+
+    .music-btn.playing .eq-bars span:nth-child(3) {
+      animation: eqBounce 0.8s infinite ease-in-out 0.3s;
+    }
+
+    @keyframes eqBounce {
+      0%, 100% { height: 4px; }
+      50% { height: 14px; }
+    }
+
+    /* ==========================================================================
+       4. Mobile Drawer Menu
+       ========================================================================== */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(4px);
+      z-index: 1100;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .mobile-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: min(82vw, 310px);
+      height: 100vh;
+      background: var(--bg-surface);
+      border-left: 1px solid var(--border);
+      z-index: 1110;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transform: translateX(100%);
+      transition: transform 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .mobile-drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 6px;
+    }
+
+    .drawer-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .drawer-nav a {
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      color: var(--text-primary);
+      transition: background-color var(--transition), color var(--transition);
+    }
+
+    .drawer-nav a:hover {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    /* ==========================================================================
+       5. Hero Section (Text Left, Portrait Right on >= 600px; Text First on Mobile)
+       ========================================================================== */
+    .hero {
+      padding: 36px 0 48px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--teal);
+      box-shadow: 0 0 0 0 rgba(139, 92, 246, 0.6);
+      animation: pulseRing 2s infinite;
+    }
+
+    @keyframes pulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(139, 92, 246, 0.55); }
+      70% { box-shadow: 0 0 0 8px rgba(139, 92, 246, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(139, 92, 246, 0); }
+    }
+
+    .hero-quote {
+      font-size: 1.55rem;
+      line-height: 1.42;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+    }
+
+    .hero-quote span {
+      color: var(--accent);
+    }
+
+    .hero-desc {
+      font-size: 1rem;
+      color: var(--text-secondary);
+      line-height: 1.8;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 4px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-size: 0.94rem;
+      font-weight: 700;
+      transition: transform 0.15s ease, box-shadow var(--transition), background-color var(--transition), border-color var(--transition);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--teal));
+      color: #ffffff;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-secondary {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    /* Portrait Card */
+    .hero-portrait-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .portrait-frame {
+      position: relative;
+      width: 100%;
+      max-width: 310px;
+      aspect-ratio: 4 / 5;
+      border-radius: var(--radius-lg);
+      padding: 6px;
+      background: linear-gradient(145deg, var(--accent), var(--teal));
+      box-shadow: var(--shadow-lg);
+    }
+
+    .portrait-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: calc(var(--radius-lg) - 5px);
+      overflow: hidden;
+      background: var(--bg-surface-alt);
+      position: relative;
+    }
+
+    .portrait-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .portrait-caption {
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: rgba(13, 27, 51, 0.78);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #f8fafc;
+      font-size: 0.82rem;
+      line-height: 1.4;
+    }
+
+    .portrait-caption strong {
+      display: block;
+      font-size: 0.9rem;
+      color: #ffffff;
+    }
+
+    /* Heartbeat Monitor Card */
+    .heartbeat-card {
+      margin-top: 26px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .heartbeat-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 0.84rem;
+    }
+
+    .heartbeat-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      color: var(--teal);
+    }
+
+    .heartbeat-metrics {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .heartbeat-canvas-wrap {
+      width: 100%;
+      height: 76px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface-alt);
+      overflow: hidden;
+    }
+
+    #heartbeatCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* ==========================================================================
+       6. Key Stats Strip
+       ========================================================================== */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .stat-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .stat-value {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .stat-label {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      line-height: 1.4;
+    }
+
+    /* ==========================================================================
+       7. Interactive Case Studies (Retail POS & Healthcare HIS)
+       ========================================================================== */
+    .cases-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .case-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .case-card:hover {
+      box-shadow: var(--shadow-md);
+    }
+
+    .case-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .case-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .case-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+
+    .case-result {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--teal);
+      background: var(--teal-soft);
+      padding: 6px 12px;
+      border-radius: 10px;
+      white-space: nowrap;
+    }
+
+    .case-summary {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    .stepper-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .step-btn {
+      padding: 10px 8px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg-surface-alt);
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-align: center;
+      transition: all var(--transition);
+    }
+
+    .step-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .step-panel {
+      background: var(--bg-surface-alt);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      border-left: 4px solid var(--teal);
+    }
+
+    .step-panel h4 {
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+      color: var(--text-primary);
+    }
+
+    .step-panel p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    /* ==========================================================================
+       8. Technical Architecture & AI Governance Grid
+       ========================================================================== */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .pillar-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .pillar-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .pillar-card h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+    }
+
+    .pillar-card p {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .chip {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--bg-surface-alt);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+
+    /* AI Vision Banner */
+    .ai-banner {
+      margin-top: 22px;
+      border-radius: var(--radius-lg);
+      padding: 26px 22px;
+      background: linear-gradient(135deg, #5b21b6 0%, #8b5cf6 100%);
+      color: #ffffff;
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .ai-banner .eyebrow {
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .ai-banner h3 {
+      font-size: 1.38rem;
+      line-height: 1.35;
+      margin-bottom: 10px;
+    }
+
+    .ai-banner p {
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 0.96rem;
+    }
+
+    .ai-guardrails {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .guardrail-item {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 0.9rem;
+    }
+
+    .guardrail-item strong {
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    /* ==========================================================================
+       9. Executive Profile (Full Text)
+       ========================================================================== */
+    .profile-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .profile-quote {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--accent);
+      padding: 14px 16px;
+      border-left: 4px solid var(--teal);
+      background: var(--bg-surface-alt);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin-bottom: 18px;
+    }
+
+    .profile-body p {
+      margin-bottom: 14px;
+      font-size: 0.98rem;
+      color: var(--text-primary);
+      text-align: justify;
+    }
+
+    .profile-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .profile-footer {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* ==========================================================================
+       10. AEO FAQ Section
+       ========================================================================== */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-item summary {
+      list-style: none;
+      padding: 18px 20px;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      user-select: none;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-chevron {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+      color: var(--accent);
+      transition: transform 0.25s ease;
+    }
+
+    .faq-item[open] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      padding: 0 20px 18px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+    }
+
+    /* ==========================================================================
+       11. Social Links & Collaboration CTA
+       ========================================================================== */
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .social-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .social-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      box-shadow: var(--shadow-md);
+    }
+
+    .social-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .social-fb { background: #1877f2; }
+    .social-ig { background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af); }
+    .social-li { background: #0a66c2; }
+    .social-line { background: #06c755; }
+
+    .social-meta {
+      min-width: 0;
+    }
+
+    .social-name {
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: var(--text-primary);
+    }
+
+    .social-handle {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .collab-bar {
+      margin-top: 18px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: flex-start;
+      justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .collab-bar h3 {
+      font-size: 1.08rem;
+      margin-bottom: 4px;
+    }
+
+    .collab-bar p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .collab-bar .btn-primary {
+      width: 100%;
+    }
+
+    /* ==========================================================================
+       12. Modal (Online Collaboration Inquiry Form)
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1300;
+      background: rgba(15, 23, 42, 0.62);
+      backdrop-filter: blur(5px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+    }
+
+    .modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-dialog {
+      width: 100%;
+      max-width: 540px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-lg);
+      transform: translateY(14px) scale(0.98);
+      transition: transform 0.24s ease;
+    }
+
+    .modal-backdrop.open .modal-dialog {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 16px;
+    }
+
+    .modal-header h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--text-primary);
+    }
+
+    .req {
+      color: #ef4444;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg-surface-alt);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.94rem;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    textarea.form-control {
+      min-height: 96px;
+      resize: vertical;
+    }
+
+    .form-error {
+      color: #ef4444;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      min-height: 20px;
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .inquiry-success {
+      display: none;
+    }
+
+    .inquiry-success.active {
+      display: block;
+    }
+
+    .summary-pre {
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: inherit;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      background: var(--bg-surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      margin: 12px 0 16px;
+      color: var(--text-primary);
+    }
+
+    /* ==========================================================================
+       13. Footer, Back-to-Top & Toast
+       ========================================================================== */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+    }
+
+    .back-to-top {
+      position: fixed;
+      right: 18px;
+      bottom: 20px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-md);
+      z-index: 950;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translate(-50%, 16px);
+      background: #142747;
+      color: #f1f5ff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      z-index: 1500;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      max-width: 90vw;
+      text-align: center;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* Scroll Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==========================================================================
+       14. Responsive Breakpoints (Tablet & Desktop)
+       ========================================================================== */
+    @media (min-width: 600px) {
+      .hero-grid {
+        grid-template-columns: 1.25fr 0.85fr;
+        gap: 32px;
+      }
+
+      .hero-portrait-wrap {
+        align-items: flex-end;
+      }
+
+      .icon-btn .btn-label {
+        display: inline;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .collab-bar {
+        flex-direction: row;
+        align-items: center;
+      }
+
+      .collab-bar .btn-primary {
+        width: auto;
+        flex-shrink: 0;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding: 0 28px;
+      }
+
+      .section {
+        padding: 72px 0;
+      }
+
+      .section-title {
+        font-size: 2rem;
+      }
+
+      .hero {
+        padding: 54px 0 60px;
+      }
+
+      .hero-quote {
+        font-size: 2rem;
+      }
+
+      .cases-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .pillars-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .ai-banner {
+        grid-template-columns: 1.2fr 1fr;
+        align-items: center;
+        padding: 34px 32px;
+      }
+
+      .social-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .profile-card {
+        padding: 34px 36px;
+      }
+    }
+
+    @media (min-width: 960px) {
+      .desktop-nav {
+        display: flex;
+      }
+
+      #menuOpenBtn {
+        display: none;
+      }
+
+      .hero-quote {
+        font-size: 2.25rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .pulse-dot, .music-btn.playing .eq-bars span { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Reading Progress Bar -->
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- Background Audio (User-Controlled, Paused by Default) -->
+  <audio id="bgMusic" loop preload="none">
+    <source src="https://img.ai365.fans/artworks/689e5578-2b38-40a9-ae2e-358a4b85d3d5/sepxzz0hiq.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="返回頂部">
+        <span class="brand-badge">DX</span>
+        <span>企業資訊策略領航者</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主導覽列">
+        <a href="#cases">實戰歷程</a>
+        <a href="#architecture">技術與 AI 治理</a>
+        <a href="#profile">專業簡介</a>
+        <a href="#faq">關鍵問答</a>
+        <a href="#connect">社群聯繫</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Background Music Toggle -->
+        <button type="button" class="icon-btn music-btn" id="musicToggle" aria-label="開啟背景音樂" aria-pressed="false">
+          <span class="eq-bars" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span class="btn-label" id="musicLabel">音樂</span>
+        </button>
+
+        <!-- Light / Dark Theme Switcher -->
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="切換至深色配色">
+          <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="btn-label" id="themeLabel">深色</span>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button type="button" class="icon-btn" id="menuOpenBtn" aria-label="開啟選單" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="行動版導覽選單" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="brand">
+        <span class="brand-badge">DX</span>
+        <span>企業資訊策略領航者</span>
+      </span>
+      <button type="button" class="icon-btn" id="menuCloseBtn" aria-label="關閉選單">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="#top" class="drawer-link">首頁理念</a>
+      <a href="#cases" class="drawer-link">實戰歷程（零售＆醫療）</a>
+      <a href="#architecture" class="drawer-link">技術防線與 AI 治理</a>
+      <a href="#profile" class="drawer-link">專業簡介</a>
+      <a href="#faq" class="drawer-link">關鍵問答（FAQ）</a>
+      <a href="#connect" class="drawer-link">社群聯繫與合作洽談</a>
+    </nav>
+  </aside>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left: Core Quote & Narrative -->
+          <div class="hero-content">
+            <div class="hero-tag">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>連鎖零售百貨 × 大型醫療體系｜數位轉型領航</span>
+            </div>
+
+            <h1 class="hero-quote">
+              「真正的數位轉型，不該讓第一線人員在焦慮中摸索，而是讓系統<span>在無聲中完成進化</span>。」
+            </h1>
+
+            <p class="hero-desc">
+              過去十餘年，橫跨「連鎖零售百貨」與「大型醫療體系」，我最核心的任務只有一件事：在企業進行最關鍵的心臟手術（核心系統轉換）時，<strong>確保心跳一秒都不會停止</strong>。
+            </p>
+
+            <div class="hero-actions">
+              <a href="#cases" class="btn-primary">探索零中斷實戰案例</a>
+              <a href="#connect" class="btn-secondary">聯繫與合作洽談</a>
+            </div>
+          </div>
+
+          <!-- Right: Executive Portrait -->
+          <div class="hero-portrait-wrap">
+            <div class="portrait-frame">
+              <div class="portrait-inner">
+                <img
+                  class="portrait-img"
+                  src="https://img.ai365.fans/artworks/689e5578-2b38-40a9-ae2e-358a4b85d3d5/qij7nvgxdn.png"
+                  alt="企業資訊策略領航者形象照"
+                  loading="eager"
+                  onerror="this.onerror=null;this.src='https://placehold.co/400x500/6d28d9/ffffff?text=DX+Leader';"
+                />
+                <div class="portrait-caption">
+                  <strong>企業資訊策略領航者</strong>
+                  <span>核心系統零中斷轉型・資安架構・AI 治理</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Heartbeat Canvas Monitor -->
+        <div class="heartbeat-card reveal">
+          <div class="heartbeat-meta">
+            <span class="heartbeat-status">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              核心系統心跳監測：運作正常（零中斷轉換標準）
+            </span>
+            <span class="heartbeat-metrics">雙軌驗證 ｜ 高可用容錯 ｜ 99.99% 持續運作</span>
+          </div>
+          <div class="heartbeat-canvas-wrap">
+            <canvas id="heartbeatCanvas" aria-label="核心系統零中斷心跳監測波紋"></canvas>
+          </div>
+        </div>
+
+        <!-- Key Metrics -->
+        <div class="stats-grid reveal">
+          <div class="stat-card">
+            <div class="stat-value">10+ 年</div>
+            <div class="stat-label">跨零售百貨與醫療體系資訊領導經驗</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">0 失誤</div>
+            <div class="stat-label">百貨新館 POS 雙軌並行開幕首日紀錄</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">40+ 院所</div>
+            <div class="stat-label">深夜黃金 10 小時 HIS 無感升級推進</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">AI 護欄</div>
+            <div class="stat-label">延伸系統治理至 AI 治理與資安落地</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section class="section" id="cases">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Battle-Tested Track Record</span>
+          <h2 class="section-title">核心系統心臟手術：兩大跨產業實戰歷程</h2>
+          <p class="section-subtitle">
+            點擊下方各階段按鈕，檢視如何透過風險控管與漸進式驗證，讓大規模系統轉換在無聲中精準落地。
+          </p>
+        </div>
+
+        <div class="cases-grid">
+          <!-- Case 1: Retail POS -->
+          <article class="case-card reveal" data-stepper="retail">
+            <div class="case-top">
+              <div>
+                <span class="case-badge">連鎖零售百貨</span>
+                <h3 class="case-title">新館開幕全新 POS 系統導入</h3>
+              </div>
+              <span class="case-result">開幕首日 0 失誤</span>
+            </div>
+            <p class="case-summary">
+              面對百貨新館開幕高壓與全新 POS 系統挑戰，設計「從單一專櫃、樓層區域到全棟」的漸進式驗證策略，並執行嚴謹的雙軌並行測試。
+            </p>
+            <div class="stepper-tabs" role="tablist" aria-label="百貨 POS 導入階段">
+              <button type="button" class="step-btn active" data-step="0" role="tab" aria-selected="true">1. 單一專櫃</button>
+              <button type="button" class="step-btn" data-step="1" role="tab" aria-selected="false">2. 樓層區域</button>
+              <button type="button" class="step-btn" data-step="2" role="tab" aria-selected="false">3. 全棟上線</button>
+            </div>
+            <div class="step-panel" role="tabpanel">
+              <h4 class="step-title">單點壓力與交易情境驗證</h4>
+              <p class="step-desc">鎖定代表性專櫃測試結帳、促銷折扣、退換貨與發票開立，確保第一線操作流暢無阻。</p>
+            </div>
+          </article>
+
+          <!-- Case 2: Healthcare HIS -->
+          <article class="case-card reveal" data-stepper="medical">
+            <div class="case-top">
+              <div>
+                <span class="case-badge">大型醫療體系（40+ 院所）</span>
+                <h3 class="case-title">資料庫與 HIS 核心系統升級</h3>
+              </div>
+              <span class="case-result">醫護隔日無感接軌</span>
+            </div>
+            <p class="case-summary">
+              面對臨床人員對系統停擺的極度擔憂，帶領外部廠商團隊善用每天閉店後的黃金 10 小時，在深夜穩健推進 40 餘家院所升級。
+            </p>
+            <div class="stepper-tabs" role="tablist" aria-label="醫療 HIS 升級階段">
+              <button type="button" class="step-btn active" data-step="0" role="tab" aria-selected="true">1. 單院驗證</button>
+              <button type="button" class="step-btn" data-step="1" role="tab" aria-selected="false">2. 黃金 10 小時</button>
+              <button type="button" class="step-btn" data-step="2" role="tab" aria-selected="false">3. 每日五家推進</button>
+            </div>
+            <div class="step-panel" role="tabpanel">
+              <h4 class="step-title">先導院所全流程演練</h4>
+              <p class="step-desc">先於單一院所完整驗證掛號、診間看診、藥局領藥與健保申報，建立標準化回退與核對清單。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture & AI Governance Section -->
+    <section class="section" id="architecture">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Architecture &amp; Leadership</span>
+          <h2 class="section-title">穩健的 IT 領導力：風險預判與業務同理</h2>
+          <p class="section-subtitle">
+            穩健的 IT 領導力不在於華麗的口號，而在於底層資安的高可用防線，以及為管理層點亮商業價值的數據中樞。
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>網路安全分區架構</h3>
+            <p>
+              依據業務敏感度與存取權限切分核心網路區域，落實最小權限原則與橫向移動防護，為跨據點營運築起堅實的資安防線。
+            </p>
+            <div class="tag-list">
+              <span class="chip">資安分區隔離</span>
+              <span class="chip">風險預判控管</span>
+            </div>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <h3>雙軌同步複製機制</h3>
+            <p>
+              結合 MS SQL 與 MongoDB 雙軌同步複製機制，確保結構化交易資料與彈性資料皆具備高可用性與即時備援能力。
+            </p>
+            <div class="tag-list">
+              <span class="chip">MS SQL</span>
+              <span class="chip">MongoDB</span>
+              <span class="chip">高可用備援</span>
+            </div>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3>AI 輔助數據決策中樞</h3>
+            <p>
+              結合 AI 輔助開發與分析流程，快速建構微軟 BI 與 Power BI 決策中樞，協助管理層即時洞察營運指標與商業價值。
+            </p>
+            <div class="tag-list">
+              <span class="chip">微軟 BI</span>
+              <span class="chip">Power BI</span>
+              <span class="chip">AI 輔助分析</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Future Vision: AI Governance -->
+        <div class="ai-banner reveal">
+          <div>
+            <span class="eyebrow">Next 3–5 Years Vision</span>
+            <h3>企業不缺 AI 工具，缺的是「安全落地的護欄」</h3>
+            <p>
+              面對未來三到五年的 AI 浪潮，我正將多年積累的系統治理與風險控管經驗，延伸至 <strong>AI 治理（AI Governance）</strong> 與 <strong>AI 資訊安全（AI Security）</strong> 領域，協助企業在擁抱 AI 紅利的同時，依然走得穩健、安全且長遠。
+            </p>
+          </div>
+          <div class="ai-guardrails">
+            <div class="guardrail-item">
+              <strong>AI 治理制度化</strong>
+              建立符合企業合規與內部稽核標準的 AI 導入與權責框架。
+            </div>
+            <div class="guardrail-item">
+              <strong>AI 資訊安全防護</strong>
+              防範機敏資料外洩與模型濫用，確保商業與醫療隱私安全無虞。
+            </div>
+            <div class="guardrail-item">
+              <strong>前線無痛落地</strong>
+              延續對前線業務的同理，讓 AI 真正成為團隊信賴的日常助力。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Executive Profile Section (Full Original Narrative) -->
+    <section class="section" id="profile">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Executive Profile</span>
+          <h2 class="section-title">專業簡介與核心理念</h2>
+        </div>
+
+        <div class="profile-card reveal">
+          <blockquote class="profile-quote">
+            「真正的數位轉型，不該讓第一線人員在焦慮中摸索，而是讓系統在無聲中完成進化。」
+          </blockquote>
+
+          <div class="profile-body" id="fullBioText">
+            <p>
+              作為橫跨「連鎖零售百貨」與「大型醫療體系」的最高資訊主管，我過去十餘年最核心的任務只有一件事：在企業進行最關鍵的心臟手術（核心系統轉換）時，確保心跳一秒都不會停止。
+            </p>
+            <p>
+              在百貨業籌備新館開幕時，面對全新的 POS 系統，我設計了「從單一專櫃、樓層區域到全棟」的漸進式驗證策略，透過嚴謹的雙軌並行測試，讓新館開幕首日交出零失誤的成績單；轉戰擁有 40 餘家院所的連鎖醫療體系後，面對臨床人員對系統停擺的極度擔憂，我帶領外部廠商團隊，善用每天閉店後的黃金 10 小時，以「單院驗證、每日五家推進」的節奏在深夜完成資料庫與 HIS 系統升級，讓醫護人員隔天一早無感接軌、照常看診。
+            </p>
+            <p>
+              我深信，穩健的 IT 領導力不在於華麗的口號，而在於對風險的預判與對前線業務的同理。在技術底層，我透過「網路安全分區架構」與「MS SQL / MongoDB 雙軌同步複製機制」為企業築起高可用的資安防線；在數據應用端，則結合 AI 輔助快速建構微軟 BI 與 Power BI 決策中樞，讓管理層看見數據背後的商業價值。
+            </p>
+            <p>
+              面對未來三到五年的 AI 浪潮，企業不缺 AI 工具，缺的是「安全落地的護欄」。我正將多年積累的系統治理與風險控管經驗，延伸至 AI 治理與 AI 資訊安全領域，協助企業在擁抱 AI 紅利的同時，依然走得穩健、安全且長遠。
+            </p>
+          </div>
+
+          <div class="profile-footer">
+            <span style="font-size:0.86rem;color:var(--text-muted);">歡迎轉載或引用於演講邀請、顧問合作與媒體介紹</span>
+            <button type="button" class="btn-secondary" id="copyBioBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              複製專業簡介
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AEO FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Key Insights &amp; FAQ</span>
+          <h2 class="section-title">關鍵問答</h2>
+          <p class="section-subtitle">針對企業數位轉型、核心系統無感升級與 AI 治理落地的核心實務解答。</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>
+              <span>如何在連鎖零售百貨新館開幕時，確保全新 POS 系統上線零失誤？</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              採用「從單一專櫃、樓層區域到全棟」的漸進式驗證策略，並搭配嚴謹的雙軌並行測試，在正式開幕前逐層排除軟硬體與流程風險，確保開幕首日達成零失誤。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>超過 40 家院所的連鎖醫療體系，如何在不影響看診的前提下完成 HIS 與資料庫升級？</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              善用每天閉店後的黃金 10 小時，帶領外部廠商團隊以「單院驗證、每日五家推進」的穩健節奏在深夜完成資料庫與 HIS 系統升級，讓醫護人員隔天一早無感接軌、照常看診。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>企業在技術底層與數據應用端，如何同時兼顧高可用資安與決策效率？</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              在底層透過「網路安全分區架構」與「MS SQL / MongoDB 雙軌同步複製機制」築起高可用資安防線；在應用端則結合 AI 輔助快速建構微軟 BI 與 Power BI 決策中樞，讓管理層即時掌握商業價值。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>面對未來三到五年的 AI 浪潮，企業最需要優先建置什麼？</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              企業不缺 AI 工具，最需要的是「安全落地的護欄」。應將系統治理與風險控管經驗延伸至 AI 治理與 AI 資訊安全領域，才能在擁抱 AI 紅利的同時確保營運穩健、安全且長遠。
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Links & Collaboration Section -->
+    <section class="section" id="connect">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Connect &amp; Collaborate</span>
+          <h2 class="section-title">社群連結與交流聯繫</h2>
+          <p class="section-subtitle">
+            歡迎透過以下社群平台交流數位轉型、資安架構與 AI 治理議題，或直接填寫線上表單洽談合作。
+          </p>
+        </div>
+
+        <div class="social-grid reveal">
+          <a class="social-card" href="https://www.facebook.com/bbslite" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon social-fb" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V11H7.3v3H10v8h3.5z"/>
+              </svg>
+            </span>
+            <div class="social-meta">
+              <div class="social-name">Facebook</div>
+              <div class="social-handle">@bbslite</div>
+            </div>
+          </a>
+
+          <a class="social-card" href="https://www.instagram.com/bbslite/" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon social-ig" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </span>
+            <div class="social-meta">
+              <div class="social-name">Instagram</div>
+              <div class="social-handle">@bbslite</div>
+            </div>
+          </a>
+
+          <a class="social-card" href="https://www.linkedin.com/in/stephenchang1970" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon social-li" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/>
+              </svg>
+            </span>
+            <div class="social-meta">
+              <div class="social-name">LinkedIn</div>
+              <div class="social-handle">stephenchang1970</div>
+            </div>
+          </a>
+
+          <a class="social-card" href="https://line.me/ti/p/CGCpm8cy3d" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon social-line" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+              </svg>
+            </span>
+            <div class="social-meta">
+              <div class="social-name">LINE</div>
+              <div class="social-handle">bbslite_tbs2</div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Online Collaboration Form CTA -->
+        <div class="collab-bar reveal">
+          <div>
+            <h3>有企業轉型顧問、系統架構健檢或 AI 治理演講合作需求？</h3>
+            <p>填寫簡短的線上合作洽談表單，系統將為您快速整理需求摘要以便立即對接。</p>
+          </div>
+          <button type="button" class="btn-primary" id="openInquiryBtn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+              <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+            </svg>
+            填寫線上合作洽談表單
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="currentYear">2026</span> 企業資訊策略領航者｜穩健、安全且長遠的數位轉型與 AI 治理</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="回到頂部">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Online Collaboration Inquiry Modal -->
+  <div class="modal-backdrop" id="inquiryModalBackdrop" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="inquiryModalTitle">
+      <div class="modal-header">
+        <h3 id="inquiryModalTitle">線上合作洽談表單</h3>
+        <button type="button" class="icon-btn" id="closeInquiryBtn" aria-label="關閉視窗">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <form id="inquiryForm" novalidate>
+        <div class="form-group">
+          <label for="inqName">姓名／稱呼 <span class="req">*</span></label>
+          <input type="text" id="inqName" class="form-control" placeholder="例如：王小明" required />
+        </div>
+
+        <div class="form-group">
+          <label for="inqCompany">企業／機構名稱</label>
+          <input type="text" id="inqCompany" class="form-control" placeholder="例如：○○連鎖集團／○○醫療體系" />
+        </div>
+
+        <div class="form-group">
+          <label for="inqContact">聯絡方式（Email / 電話 / LINE ID） <span class="req">*</span></label>
+          <input type="text" id="inqContact" class="form-control" placeholder="例如：name@company.com 或 LINE ID" required />
+        </div>
+
+        <div class="form-group">
+          <label for="inqTopic">合作主題</label>
+          <select id="inqTopic" class="form-control">
+            <option value="企業數位轉型與核心系統轉換顧問">企業數位轉型與核心系統轉換顧問</option>
+            <option value="AI 治理與 AI 資訊安全落地規劃">AI 治理與 AI 資訊安全落地規劃</option>
+            <option value="資安架構與 Power BI 決策中樞建置">資安架構與 Power BI 決策中樞建置</option>
+            <option value="企業內訓、專題演講或媒體交流">企業內訓、專題演講或媒體交流</option>
+            <option value="其他合作事宜">其他合作事宜</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="inqMessage">合作需求簡述 <span class="req">*</span></label>
+          <textarea id="inqMessage" class="form-control" placeholder="請簡述您的專案背景、預計時程或希望討論的重點..." required></textarea>
+        </div>
+
+        <div class="form-error" id="inquiryFormError" role="alert"></div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary" id="cancelInquiryBtn">取消</button>
+          <button type="submit" class="btn-primary" id="submitInquiryBtn">送出合作洽談</button>
+        </div>
+      </form>
+
+      <div class="inquiry-success" id="inquirySuccessBox">
+        <p id="inquirySuccessTitle" style="font-weight:700;color:var(--teal);margin-bottom:6px;">已完成合作洽談登記！</p>
+        <p id="inquirySuccessDesc" style="font-size:0.88rem;color:var(--text-secondary);">您可以一鍵複製以下摘要，並直接點擊前往 LINE（bbslite_tbs2）傳送聯繫：</p>
+        <pre class="summary-pre" id="inquirySummaryText"></pre>
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary" id="resetInquiryBtn">重新填寫</button>
+          <button type="button" class="btn-secondary" id="copySummaryBtn">一鍵複製摘要</button>
+          <a href="https://line.me/ti/p/CGCpm8cy3d" target="_blank" rel="noopener noreferrer" class="btn-primary">前往 LINE 聯繫</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /**
+       * Toast Helper (Non-blocking notification, replaces alert)
+       */
+      var toastTimer = null;
+      function showToast(message) {
+        var toastEl = document.getElementById("toast");
+        if (!toastEl) return;
+        toastEl.textContent = message;
+        toastEl.classList.add("show");
+        if (toastTimer) window.clearTimeout(toastTimer);
+        toastTimer = window.setTimeout(function () {
+          toastEl.classList.remove("show");
+        }, 2600);
+      }
+
+      /**
+       * Clipboard Copy Helper (Uses execCommand for iFrame compatibility)
+       */
+      function copyTextToClipboard(text, successMsg) {
+        try {
+          var temp = document.createElement("textarea");
+          temp.value = text;
+          temp.setAttribute("readonly", "");
+          temp.style.position = "fixed";
+          temp.style.left = "-9999px";
+          document.body.appendChild(temp);
+          temp.select();
+          temp.setSelectionRange(0, text.length);
+          var ok = document.execCommand("copy");
+          document.body.removeChild(temp);
+          showToast(ok ? successMsg : "無法自動複製，請手動選取內容。");
+        } catch (err) {
+          showToast("複製時發生錯誤，請手動選取內容。");
+        }
+      }
+
+      /**
+       * 1. Theme Switcher (Default: Light Mode)
+       */
+      function initTheme() {
+        var htmlEl = document.documentElement;
+        var toggleBtn = document.getElementById("themeToggle");
+        var iconEl = document.getElementById("themeIcon");
+        var labelEl = document.getElementById("themeLabel");
+
+        function updateIcon(theme) {
+          if (theme === "dark") {
+            if (iconEl) {
+              iconEl.innerHTML =
+                '<circle cx="12" cy="12" r="5"></circle>' +
+                '<line x1="12" y1="1" x2="12" y2="3"></line>' +
+                '<line x1="12" y1="21" x2="12" y2="23"></line>' +
+                '<line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>' +
+                '<line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>' +
+                '<line x1="1" y1="12" x2="3" y2="12"></line>' +
+                '<line x1="21" y1="12" x2="23" y2="12"></line>' +
+                '<line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>' +
+                '<line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>';
+            }
+            if (labelEl) labelEl.textContent = "淺色";
+            if (toggleBtn) toggleBtn.setAttribute("aria-label", "切換至淺色配色");
+          } else {
+            if (iconEl) {
+              iconEl.innerHTML = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+            }
+            if (labelEl) labelEl.textContent = "深色";
+            if (toggleBtn) toggleBtn.setAttribute("aria-label", "切換至深色配色");
+          }
+        }
+
+        function applyTheme(theme) {
+          if (theme === "dark") {
+            htmlEl.setAttribute("data-theme", "dark");
+          } else {
+            htmlEl.removeAttribute("data-theme");
+          }
+          updateIcon(theme);
+        }
+
+        var savedTheme = null;
+        try {
+          savedTheme = window.localStorage.getItem("cio_site_theme");
+        } catch (err) {
+          // Ignore storage restrictions
+        }
+
+        // Default to Light Mode unless user explicitly chose Dark Mode
+        if (savedTheme === "dark") {
+          applyTheme("dark");
+        } else {
+          applyTheme("light");
+        }
+
+        if (toggleBtn) {
+          toggleBtn.addEventListener("click", function () {
+            var isDark = htmlEl.getAttribute("data-theme") === "dark";
+            var nextTheme = isDark ? "light" : "dark";
+            applyTheme(nextTheme);
+            try {
+              window.localStorage.setItem("cio_site_theme", nextTheme);
+            } catch (err) {
+              // Ignore storage restrictions
+            }
+            showToast(nextTheme === "dark" ? "已切換至深色配色" : "已切換至淺色配色");
+          });
+        }
+      }
+
+      /**
+       * 2. Background Music Controller (Native HTML5 Audio)
+       */
+      function initBackgroundMusic() {
+        var audio = document.getElementById("bgMusic");
+        var btn = document.getElementById("musicToggle");
+        var label = document.getElementById("musicLabel");
+        if (!audio || !btn) return;
+
+        audio.volume = 0.35;
+
+        function setPlayingUI(isPlaying) {
+          btn.classList.toggle("playing", isPlaying);
+          btn.setAttribute("aria-pressed", isPlaying ? "true" : "false");
+          btn.setAttribute("aria-label", isPlaying ? "暫停背景音樂" : "開啟背景音樂");
+          if (label) {
+            label.textContent = isPlaying ? "播放中" : "音樂";
+          }
+        }
+
+        btn.addEventListener("click", function () {
+          if (audio.paused) {
+            var playPromise = audio.play();
+            if (playPromise && typeof playPromise.then === "function") {
+              playPromise
+                .then(function () {
+                  setPlayingUI(true);
+                  showToast("背景音樂已開啟");
+                })
+                .catch(function () {
+                  setPlayingUI(false);
+                  showToast("無法播放音訊，請稍後再試。");
+                });
+            } else {
+              setPlayingUI(true);
+              showToast("背景音樂已開啟");
+            }
+          } else {
+            audio.pause();
+            setPlayingUI(false);
+            showToast("背景音樂已暫停");
+          }
+        });
+
+        audio.addEventListener("error", function () {
+          setPlayingUI(false);
+        });
+      }
+
+      /**
+       * 3. Mobile Navigation Drawer
+       */
+      function initMobileDrawer() {
+        var openBtn = document.getElementById("menuOpenBtn");
+        var closeBtn = document.getElementById("menuCloseBtn");
+        var drawer = document.getElementById("mobileDrawer");
+        var backdrop = document.getElementById("drawerBackdrop");
+        if (!openBtn || !drawer || !backdrop) return;
+
+        var links = drawer.querySelectorAll(".drawer-link");
+
+        function openDrawer() {
+          drawer.classList.add("open");
+          backdrop.classList.add("open");
+          drawer.setAttribute("aria-hidden", "false");
+          backdrop.setAttribute("aria-hidden", "false");
+          openBtn.setAttribute("aria-expanded", "true");
+          document.body.style.overflow = "hidden";
+        }
+
+        function closeDrawer() {
+          drawer.classList.remove("open");
+          backdrop.classList.remove("open");
+          drawer.setAttribute("aria-hidden", "true");
+          backdrop.setAttribute("aria-hidden", "true");
+          openBtn.setAttribute("aria-expanded", "false");
+          document.body.style.overflow = "";
+        }
+
+        openBtn.addEventListener("click", openDrawer);
+        if (closeBtn) closeBtn.addEventListener("click", closeDrawer);
+        backdrop.addEventListener("click", closeDrawer);
+
+        for (var i = 0; i < links.length; i++) {
+          links[i].addEventListener("click", closeDrawer);
+        }
+
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && drawer.classList.contains("open")) {
+            closeDrawer();
+          }
+        });
+      }
+
+      /**
+       * 4. Scroll Progress, Back-to-Top, Reveal Animations & Active Nav
+       */
+      function initScrollBehaviors() {
+        var progressBar = document.getElementById("progressBar");
+        var backToTop = document.getElementById("backToTop");
+        var navLinks = document.querySelectorAll(".desktop-nav a");
+        var sections = document.querySelectorAll("main section[id]");
+
+        function onScroll() {
+          var scrollTop = window.pageYOffset || document.documentElement.scrollTop || 0;
+          var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          var percent = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+
+          if (progressBar) {
+            progressBar.style.width = percent + "%";
+          }
+
+          if (backToTop) {
+            if (scrollTop > 360) {
+              backToTop.classList.add("visible");
+            } else {
+              backToTop.classList.remove("visible");
+            }
+          }
+
+          // Highlight active section in desktop nav
+          var currentId = "";
+          for (var i = 0; i < sections.length; i++) {
+            var rect = sections[i].getBoundingClientRect();
+            if (rect.top <= 140) {
+              currentId = sections[i].id;
+            }
+          }
+          for (var j = 0; j < navLinks.length; j++) {
+            var href = navLinks[j].getAttribute("href");
+            navLinks[j].classList.toggle("active", href === "#" + currentId);
+          }
+        }
+
+        window.addEventListener("scroll", onScroll, { passive: true });
+        onScroll();
+
+        if (backToTop) {
+          backToTop.addEventListener("click", function () {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          });
+        }
+
+        // IntersectionObserver for reveal animations
+        var revealEls = document.querySelectorAll(".reveal");
+        if ("IntersectionObserver" in window) {
+          var observer = new IntersectionObserver(
+            function (entries) {
+              for (var k = 0; k < entries.length; k++) {
+                if (entries[k].isIntersecting) {
+                  entries[k].target.classList.add("visible");
+                  observer.unobserve(entries[k].target);
+                }
+              }
+            },
+            { threshold: 0.12 }
+          );
+          for (var m = 0; m < revealEls.length; m++) {
+            observer.observe(revealEls[m]);
+          }
+        } else {
+          for (var n = 0; n < revealEls.length; n++) {
+            revealEls[n].classList.add("visible");
+          }
+        }
+      }
+
+      /**
+       * 5. Interactive Case Study Steppers (Retail POS & Healthcare HIS)
+       */
+      function initSteppers() {
+        var stepData = {
+          retail: [
+            {
+              title: "單點壓力與交易情境驗證",
+              desc: "鎖定代表性專櫃測試結帳、促銷折扣、退換貨與發票開立，確保第一線操作流暢無阻。"
+            },
+            {
+              title: "樓層區域雙軌並行測試",
+              desc: "擴大至整個樓層進行新舊流程與帳務核對，提前暴露跨專櫃網路負載與對帳異常風險。"
+            },
+            {
+              title: "全棟切換與開幕首日零失誤",
+              desc: "完成全館 POS 系統穩定上線，在開幕人潮高峰下交出零中斷、零失誤的營運成績單。"
+            }
+          ],
+          medical: [
+            {
+              title: "先導院所全流程演練",
+              desc: "先於單一院所完整驗證掛號、診間看診、藥局領藥與健保申報，建立標準化回退與核對清單。"
+            },
+            {
+              title: "閉店後黃金 10 小時深夜作戰",
+              desc: "帶領外部廠商團隊精準排程，於休診期間完成資料庫轉移、HIS 升級與自動化健康檢查。"
+            },
+            {
+              title: "每日五家穩健推進 40+ 院所",
+              desc: "以可控風險的批次節奏推進全體系升級，讓臨床醫護隔天一早無感接軌、照常看診。"
+            }
+          ]
+        };
+
+        var cards = document.querySelectorAll("[data-stepper]");
+        for (var i = 0; i < cards.length; i++) {
+          (function (card) {
+            var key = card.getAttribute("data-stepper");
+            var buttons = card.querySelectorAll(".step-btn");
+            var titleEl = card.querySelector(".step-title");
+            var descEl = card.querySelector(".step-desc");
+            var items = stepData[key];
+            if (!items) return;
+
+            for (var j = 0; j < buttons.length; j++) {
+              buttons[j].addEventListener("click", function () {
+                var idx = parseInt(this.getAttribute("data-step"), 10);
+                if (isNaN(idx) || !items[idx]) return;
+
+                for (var k = 0; k < buttons.length; k++) {
+                  var isActive = k === idx;
+                  buttons[k].classList.toggle("active", isActive);
+                  buttons[k].setAttribute("aria-selected", isActive ? "true" : "false");
+                }
+                if (titleEl) titleEl.textContent = items[idx].title;
+                if (descEl) descEl.textContent = items[idx].desc;
+              });
+            }
+          })(cards[i]);
+        }
+      }
+
+      /**
+       * 6. Copy Executive Profile Button
+       */
+      function initCopyButtons() {
+        var copyBtn = document.getElementById("copyBioBtn");
+        var bioEl = document.getElementById("fullBioText");
+        if (!copyBtn || !bioEl) return;
+
+        copyBtn.addEventListener("click", function () {
+          var quote = "「真正的數位轉型，不該讓第一線人員在焦慮中摸索，而是讓系統在無聲中完成進化。」\n\n";
+          var paragraphs = bioEl.querySelectorAll("p");
+          var bodyParts = [];
+          for (var i = 0; i < paragraphs.length; i++) {
+            bodyParts.push(paragraphs[i].textContent.trim());
+          }
+          copyTextToClipboard(quote + bodyParts.join("\n\n"), "已複製專業簡介！");
+        });
+      }
+
+      /**
+       * 7. Heartbeat Monitor Canvas (Zero-Downtime Core System Visual)
+       */
+      function initHeartbeatCanvas() {
+        var canvas = document.getElementById("heartbeatCanvas");
+        if (!canvas || !canvas.getContext) return;
+        var ctx = canvas.getContext("2d");
+        var offset = 0;
+        var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        function resizeCanvas() {
+          var parent = canvas.parentElement;
+          if (!parent) return;
+          var dpr = Math.min(window.devicePixelRatio || 1, 2);
+          var w = parent.clientWidth;
+          var h = parent.clientHeight;
+          canvas.width = Math.max(1, Math.floor(w * dpr));
+          canvas.height = Math.max(1, Math.floor(h * dpr));
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        function ecgWave(phase) {
+          // Normalized phase in [0, 1)
+          var p = phase - Math.floor(phase);
+          if (p > 0.12 && p < 0.2) return -Math.sin(((p - 0.12) / 0.08) * Math.PI) * 0.16;
+          if (p >= 0.28 && p < 0.31) return 0.18 * ((p - 0.28) / 0.03);
+          if (p >= 0.31 && p < 0.345) return 0.18 - 1.12 * ((p - 0.31) / 0.035);
+          if (p >= 0.345 && p < 0.38) return -0.94 + 1.24 * ((p - 0.345) / 0.035);
+          if (p >= 0.38 && p < 0.415) return 0.30 - 0.30 * ((p - 0.38) / 0.035);
+          if (p > 0.5 && p < 0.64) return -Math.sin(((p - 0.5) / 0.14) * Math.PI) * 0.24;
+          return 0;
+        }
+
+        function drawFrame() {
+          var parent = canvas.parentElement;
+          if (!parent) return;
+          var w = parent.clientWidth;
+          var h = parent.clientHeight;
+          var midY = h * 0.54;
+          var amp = h * 0.38;
+
+          ctx.clearRect(0, 0, w, h);
+
+          var isDark = document.documentElement.getAttribute("data-theme") === "dark";
+          var gridColor = isDark ? "rgba(196, 181, 253, 0.12)" : "rgba(109, 40, 217, 0.09)";
+          var lineColor = isDark ? "#c084fc" : "#8b5cf6";
+
+          // Subtle background grid
+          ctx.strokeStyle = gridColor;
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          for (var gx = 0; gx < w; gx += 28) {
+            ctx.moveTo(gx, 0);
+            ctx.lineTo(gx, h);
+          }
+          ctx.moveTo(0, midY);
+          ctx.lineTo(w, midY);
+          ctx.stroke();
+
+          // Heartbeat wave
+          ctx.strokeStyle = lineColor;
+          ctx.lineWidth = 2.2;
+          ctx.lineJoin = "round";
+          ctx.beginPath();
+          var cyclePx = 220;
+          for (var x = 0; x <= w; x += 2) {
+            var y = midY + ecgWave((x + offset) / cyclePx) * amp;
+            if (x === 0) ctx.moveTo(x, y);
+            else ctx.lineTo(x, y);
+          }
+          ctx.stroke();
+
+          if (!reducedMotion) {
+            offset = (offset + 1.35) % cyclePx;
+            window.requestAnimationFrame(drawFrame);
+          }
+        }
+
+        resizeCanvas();
+        window.addEventListener("resize", function () {
+          resizeCanvas();
+          if (reducedMotion) drawFrame();
+        });
+        drawFrame();
+      }
+
+      /**
+       * 8. Online Collaboration Inquiry Modal (with CORS-free Google Apps Script integration)
+       */
+      function initInquiryModal() {
+        var GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbx8bJ5VyXjSLMBS4Vv-EEWsx4aFI5G83W2GrqIbk2YcqXZ4iwvsWjsCDpkx92SM0G3b/exec";
+
+        var openBtn = document.getElementById("openInquiryBtn");
+        var backdrop = document.getElementById("inquiryModalBackdrop");
+        var closeBtn = document.getElementById("closeInquiryBtn");
+        var cancelBtn = document.getElementById("cancelInquiryBtn");
+        var form = document.getElementById("inquiryForm");
+        var submitBtn = document.getElementById("submitInquiryBtn");
+        var errorEl = document.getElementById("inquiryFormError");
+        var successBox = document.getElementById("inquirySuccessBox");
+        var successTitleEl = document.getElementById("inquirySuccessTitle");
+        var successDescEl = document.getElementById("inquirySuccessDesc");
+        var summaryEl = document.getElementById("inquirySummaryText");
+        var copySummaryBtn = document.getElementById("copySummaryBtn");
+        var resetBtn = document.getElementById("resetInquiryBtn");
+
+        if (!openBtn || !backdrop || !form) return;
+
+        var nameInput = document.getElementById("inqName");
+        var companyInput = document.getElementById("inqCompany");
+        var contactInput = document.getElementById("inqContact");
+        var topicInput = document.getElementById("inqTopic");
+        var messageInput = document.getElementById("inqMessage");
+        var isSubmitting = false;
+
+        function setSubmittingState(loading) {
+          isSubmitting = loading;
+          if (submitBtn) {
+            submitBtn.disabled = loading;
+            submitBtn.style.opacity = loading ? "0.7" : "1";
+            submitBtn.textContent = loading ? "資料傳送中..." : "送出合作洽談";
+          }
+        }
+
+        function openModal() {
+          backdrop.classList.add("open");
+          backdrop.setAttribute("aria-hidden", "false");
+          document.body.style.overflow = "hidden";
+          if (nameInput && form.style.display !== "none") {
+            window.setTimeout(function () {
+              nameInput.focus();
+            }, 120);
+          }
+        }
+
+        function closeModal() {
+          backdrop.classList.remove("open");
+          backdrop.setAttribute("aria-hidden", "true");
+          document.body.style.overflow = "";
+        }
+
+        function resetFormView() {
+          form.reset();
+          form.style.display = "block";
+          if (successBox) successBox.classList.remove("active");
+          if (errorEl) errorEl.textContent = "";
+          if (nameInput) nameInput.focus();
+        }
+
+        openBtn.addEventListener("click", openModal);
+        if (closeBtn) closeBtn.addEventListener("click", closeModal);
+        if (cancelBtn) cancelBtn.addEventListener("click", closeModal);
+
+        backdrop.addEventListener("click", function (e) {
+          if (e.target === backdrop) {
+            closeModal();
+          }
+        });
+
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && backdrop.classList.contains("open")) {
+            closeModal();
+          }
+        });
+
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          if (isSubmitting) return;
+
+          var name = nameInput ? nameInput.value.trim() : "";
+          var company = companyInput ? companyInput.value.trim() : "";
+          var contact = contactInput ? contactInput.value.trim() : "";
+          var topic = topicInput ? topicInput.value : "";
+          var message = messageInput ? messageInput.value.trim() : "";
+
+          if (!name || !contact || !message) {
+            if (errorEl) {
+              errorEl.textContent = "請填寫所有標有 * 號的必填欄位（姓名、聯絡方式與合作需求）。";
+            }
+            return;
+          }
+
+          if (errorEl) errorEl.textContent = "";
+
+          var summaryText =
+            "【線上合作洽談摘要】\n" +
+            "姓名／稱呼：" + name + "\n" +
+            (company ? "企業／機構：" + company + "\n" : "") +
+            "聯絡方式：" + contact + "\n" +
+            "合作主題：" + topic + "\n" +
+            "需求簡述：\n" + message;
+
+          // 與 GAS Code.gs 嚴格對應的傳送欄位
+          var payload = {
+            name: name,
+            company: company,
+            contact: contact,
+            topic: topic,
+            message: message,
+            source: window.location.href || "一頁式網站表單"
+          };
+
+          function showSuccessView(title, desc, toastMsg) {
+            if (summaryEl) summaryEl.textContent = summaryText;
+            if (successTitleEl) successTitleEl.textContent = title;
+            if (successDescEl) successDescEl.textContent = desc;
+            form.style.display = "none";
+            if (successBox) successBox.classList.add("active");
+            showToast(toastMsg);
+          }
+
+          // 若尚未填入正式的 GAS 網址，先以本機預覽模式顯示摘要，避免報錯
+          if (!GAS_WEB_APP_URL || GAS_WEB_APP_URL === "YOUR_GAS_WEB_APP_URL") {
+            showSuccessView(
+              "已完成合作洽談摘要（本機預覽模式）",
+              "提醒：請在程式碼中將 GAS_WEB_APP_URL 替換為您的部署網址，即可自動寫入 Google 試算表。",
+              "已產生洽談摘要（尚未串接 GAS 網址）"
+            );
+            return;
+          }
+
+          setSubmittingState(true);
+
+          // 使用 text/plain;charset=utf-8 作為 CORS Simple Request，避免觸發瀏覽器 OPTIONS 預檢錯誤
+          window.fetch(GAS_WEB_APP_URL, {
+            method: "POST",
+            redirect: "follow",
+            headers: {
+              "Content-Type": "text/plain;charset=utf-8"
+            },
+            body: JSON.stringify(payload)
+          })
+            .then(function (response) {
+              if (!response.ok) {
+                throw new Error("HTTP " + response.status);
+              }
+              return response.json();
+            })
+            .then(function (result) {
+              if (result && result.status === "success") {
+                showSuccessView(
+                  "已成功送出合作洽談！",
+                  "您的資料已安全寫入 Google 試算表。您也可以複製以下摘要或直接前往 LINE（bbslite_tbs2）聯繫：",
+                  "表單已成功寫入 Google 試算表！"
+                );
+              } else {
+                throw new Error((result && result.message) || "寫入試算表失敗");
+              }
+            })
+            .catch(function (err) {
+              if (errorEl) {
+                errorEl.textContent = "送出失敗，請稍後再試或改用下方 LINE 直接聯繫。（" + err.message + "）";
+              }
+              showToast("資料傳送失敗，請檢查網路或 GAS 部署權限。");
+            })
+            .then(function () {
+              setSubmittingState(false);
+            });
+        });
+
+        if (copySummaryBtn && summaryEl) {
+          copySummaryBtn.addEventListener("click", function () {
+            copyTextToClipboard(summaryEl.textContent || "", "已複製洽談摘要！");
+          });
+        }
+
+        if (resetBtn) {
+          resetBtn.addEventListener("click", resetFormView);
+        }
+      }
+
+      /**
+       * Initialize all interactive modules once DOM is ready.
+       */
+      function initAll() {
+        var yearEl = document.getElementById("currentYear");
+        if (yearEl) {
+          yearEl.textContent = String(new Date().getFullYear());
+        }
+        initTheme();
+        initBackgroundMusic();
+        initMobileDrawer();
+        initScrollBehaviors();
+        initSteppers();
+        initCopyButtons();
+        initHeartbeatCanvas();
+        initInquiryModal();
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initAll);
+      } else {
+        initAll();
+      }
+    })();
+  </script>
+</body>
+</html>
